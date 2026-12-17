@@ -16,6 +16,12 @@
 main{scroll-margin-top:135px}
 .section-heading h1{font-size:clamp(57px,6.5vw,94px);margin:3px 0}
 .contact-section h1{font-size:clamp(72px,8vw,126px);margin:12px 0 20px}
+.hero .role,.listen{font:italic 400 clamp(16px,1.55vw,24px)/1.55 var(--serif);color:var(--burgundy);letter-spacing:0}
+.listen{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:22px}
+.listen a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;min-height:44px;border-bottom:1px solid #c3a99c}
+.listen a:hover,.listen a:focus-visible{border-color:currentColor}
+.listen span{font:14px var(--sans)}
+@media(max-width:760px){.hero .role,.listen{font-size:clamp(15px,4vw,21px)}}
 </style>
 </head>
 <body>
@@ -23,21 +29,18 @@ main{scroll-margin-top:135px}
 <header class="site-header">
   <div class="wordmark" aria-label="June on the Moon"><span>JUNE<br>ON THE<br>MOON</span><span class="moon-mark" aria-hidden="true">◐</span></div>
   <nav class="primary-nav" aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/media/">Media</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
-  <div class="social-nav" aria-label="Music and social links"><a href="https://www.instagram.com/juneonthemoonmusic/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">IG</a><a href="https://www.youtube.com/watch?v=In9rB8typNE" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube">YT</a><a href="https://open.spotify.com/artist/4D7fnI4k0SwiiH1v9u6l1j" target="_blank" rel="noopener noreferrer" title="Spotify" aria-label="Spotify">SP</a><a href="https://juneonthemoonmusic.bandcamp.com/track/leaving-samsara-where-i-am" target="_blank" rel="noopener noreferrer" title="Bandcamp" aria-label="Bandcamp">BC</a></div>
+  <div class="social-nav" aria-label="Music and social links"><a href="https://www.instagram.com/juneonthemoonmusic/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram"><svg width="21" height="21" aria-hidden="true" focusable="false"><use href="/assets/social.svg#instagram"/></svg></a><a href="https://www.youtube.com/watch?v=In9rB8typNE" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube"><svg width="21" height="21" aria-hidden="true" focusable="false"><use href="/assets/social.svg#youtube"/></svg></a><a href="https://open.spotify.com/artist/4D7fnI4k0SwiiH1v9u6l1j" target="_blank" rel="noopener noreferrer" title="Spotify" aria-label="Spotify"><svg width="21" height="21" aria-hidden="true" focusable="false"><use href="/assets/social.svg#spotify"/></svg></a><a href="https://juneonthemoonmusic.bandcamp.com/track/leaving-samsara-where-i-am" target="_blank" rel="noopener noreferrer" title="Bandcamp" aria-label="Bandcamp"><svg width="21" height="21" aria-hidden="true" focusable="false"><use href="/assets/social.svg#bandcamp"/></svg></a></div>
 </header>
 <main id="main">
 <section id="home" class="hero" aria-labelledby="hero-title">
  <div class="hero-copy">
-  <p class="overline">INDEPENDENT ARTIST / BROWN LOTUS RECORDS</p>
   <h1 id="hero-title"><em>June on</em><br>the Moon</h1>
-  <p class="role">COMPOSER / SONGWRITER / GUITARIST<br>SOUND DESIGNER / MULTI-INSTRUMENTALIST</p>
-  <div class="accent-rule"></div>
-  <p class="hero-poem">Folk poetry, cinematic sound and sonic storytelling.</p>
-  <div class="actions"><a class="btn solid" href="https://juneonthemoonmusic.bandcamp.com/track/leaving-samsara-where-i-am" target="_blank" rel="noopener noreferrer">Listen to music <span aria-hidden="true">↗</span></a><a class="btn outline" href="https://www.youtube.com/watch?v=In9rB8typNE" target="_blank" rel="noopener noreferrer">Watch film <span aria-hidden="true">↗</span></a></div>
+  <p class="role">Composer / Songwriter / Guitarist<br>Sound Designer / Multi-instrumentalist</p>
+  <footer class="listen"><a href="https://juneonthemoonmusic.bandcamp.com/track/leaving-samsara-where-i-am" target="_blank" rel="noopener noreferrer">Listen to music <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=In9rB8typNE" target="_blank" rel="noopener noreferrer">Watch film <span aria-hidden="true">↗</span></a></footer>
  </div>
  <div class="hero-photo"><img src="/assets/june-hero-2.jpg" alt="June on the Moon — official artist press portrait" fetchpriority="high"><span class="photo-caption">JUNE ON THE MOON / ARTIST PRESS PORTRAIT</span></div>
 </section>
 <div class="ticker" aria-label="Artistic disciplines"><span>FOLK · JAZZ · NEO-SOUL · CINEMATIC COMPOSITION · CROSS-CULTURAL COLLABORATION</span><span>KENYA · SAINT LUCIA · DIASPORA</span></div>
 </main>
-<footer class="footer"><span>© 2026 June on the Moon · Brown Lotus Records</span><span>FOLK POETRY / MUSIC IN MOTION</span></footer>
+<footer class="footer"><span>© 2026 June on the Moon</span></footer>
 </body></html>
